@@ -26,7 +26,7 @@ variable "NODE_VERSION" {
 
 variable "COREPACK_VERSION" {
   // renovate: datasource=npm depName=corepack
-  default = "0.36.0"
+  default = "0.37.0"
 }
 
 group "default" {
