@@ -6,6 +6,10 @@ ARG SRC_SHA256
 
 ADD --checksum=sha256:${SRC_SHA256} https://github.com/traefik/traefik/releases/download/${VERSION}/traefik-${VERSION}.src.tar.gz /tmp/traefik.src.tar.gz
 
+RUN apt-get update && \
+  apt-get install -y --no-install-recommends gzip && \
+  rm -rf /var/lib/apt/lists/*
+
 WORKDIR /src
 RUN tar -xzf /tmp/traefik.src.tar.gz && rm /tmp/traefik.src.tar.gz
 
