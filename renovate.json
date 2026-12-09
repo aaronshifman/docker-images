@@ -12,6 +12,17 @@
       ],
       "datasourceTemplate": "{{#if datasource}}{{{datasource}}}{{else}}github-releases{{/if}}",
       "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver{{/if}}"
+    },
+    {
+      "customType": "regex",
+      "description": "Tag + sha of a GH release attachement. This is hella jank and requires the version + sha to be in that exact format whitspace inclusive",
+      "managerFilePatterns": [
+        "/(^|/)docker-bake\\.hcl$/"
+      ],
+      "matchStrings": [
+        "renovate-attachment: depName=(?<depName>\\S+)\\n\\s+default = \"(?<currentValue>[^\"]+)\"\\n}\\n\\nvariable \"SRC_SHA256\" {\\n\\s+default = \"(?<currentDigest>[a-f0-9]{64})\""
+      ],
+      "datasourceTemplate": "github-release-attachments"
     }
   ],
   "extends": [
