@@ -13,6 +13,6 @@ RUN install-tool helm "${HELM_VERSION}" \
   && install-tool node "${NODE_VERSION}" \
   && install-tool corepack "${COREPACK_VERSION}"
 
-COPY --from=docker.io/mikefarah/yq:4.54.1@sha256:4b3d9475d65571d28cbb19544d3820ec2945e4c8b2f18279394282b8dc3a592e /usr/bin/yq /usr/local/bin/yq
+COPY --from=docker.io/mikefarah/yq:4.55.1@sha256:fa87b3ad7c976c0bed64906caf15d7038da29b47d70259a613aa7694de6dc71b /usr/bin/yq /usr/local/bin/yq
 
 USER 12021
