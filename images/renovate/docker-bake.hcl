@@ -29,6 +29,11 @@ variable "COREPACK_VERSION" {
   default = "0.36.0"
 }
 
+variable "MISE_VERSION" {
+  // renovate: datasource=github-releases depName=jdx/mise extractVersion=^v(?<version>.+)$
+  default = "2026.12.7"
+}
+
 group "default" {
   targets = [ "image" ]
 }
@@ -41,6 +46,7 @@ target "image" {
     KUSTOMIZE_VERSION = "${KUSTOMIZE_VERSION}"
     NODE_VERSION      = "${NODE_VERSION}"
     COREPACK_VERSION  = "${COREPACK_VERSION}"
+    MISE_VERSION      = "${MISE_VERSION}"
   }
   tags = ["${IMAGE}:${VERSION}"]
   labels = {
