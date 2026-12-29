@@ -6,11 +6,11 @@ variable "IMAGE" {
 
 variable "VERSION" {
   // renovate-attachment: depName=traefik/traefik
-  default = "v3.7.21"
+  default = "v3.8.3"
 }
 
 variable "SRC_SHA256" {
-  default = "a63e9220416c7c409227088b1008f1f2f01d24fb70fd629e579c63b77cdcf9dc"
+  default = "9d16fbe0c59d93bb009ec42270ec87211a9ebe48e87c35fd3e3f08b0c5bb0bbd"
 }
 
 group "default" {
