@@ -31,7 +31,7 @@ variable "COREPACK_VERSION" {
 
 variable "MISE_VERSION" {
   // renovate: datasource=github-releases depName=jdx/mise extractVersion=^v(?<version>.+)$
-  default = "2026.12.7"
+  default = "2026.12.23"
 }
 
 group "default" {
