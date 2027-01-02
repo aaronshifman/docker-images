@@ -1,4 +1,4 @@
-FROM dhi.io/golang:1-debian13-dev@sha256:39947402d8e52fcaeb8f8a3b00f4377414464fb89437c7ba67358cf4c5caaac9 AS build
+FROM dhi.io/golang:1-debian13-dev@sha256:fd55930bc912d95b622025d9b92fd194423fd4dcd41fe19c76cf23d1b8510313 AS build
 
 ARG VERSION
 
